@@ -1,0 +1,1494 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+:root {
+    --bg-page: #ffffff;
+    --bg-surface: #f7f8fa;
+    --text-main: #1a1d24;
+    --text-light: #ffffff;
+    --text-muted: #525866;
+    --primary: #2563eb;
+    --gradient-brand: linear-gradient(to right, rgba(68, 221, 138, 0.85), rgba(21, 183, 226, 0.85));
+       
+}
+
+.site-header {
+    width: 1680px;
+    height: 80px;
+    background-color: rgba(21, 34, 55, 1);
+    
+}
+
+.nav {
+    display:flex;
+    flex-direction: row;
+}
+
+.header .Btn_01 {
+  background: linear-gradient(#44DD8A, #15B7E2);
+  border-radius: 6px;
+  width: 130;
+  height: 40;
+  top: 20px;
+  left: 1449px;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.section-dark {
+  background-color: #152237;
+  color: #ffffff;
+  padding: 4rem 2rem;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.section-dark .container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-dark h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  margin: 0 0 2rem;
+  color: #ffffff;
+}
+
+/* Grille de 4 cartes */
+.section-dark .courses-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+/* Bloc visuel vert */
+.section-dark .card-media {
+  position: relative;
+  height: 180px;
+  background-color: #44dd8a;
+  margin-bottom: 1.25rem;
+}
+
+.section-dark .card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Badge de prix blanc chevauchant le bas du bloc vert */
+.section-dark .price-badge {
+  position: absolute;
+  bottom: -14px;
+  right: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background-color: #ffffff;
+  color: #152237;
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  font-weight: 800;
+  font-size: 0.9rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+/* Prix barré (60 €) */
+.section-dark .price-badge del {
+  font-weight: 400;
+  font-size: 0.75rem;
+  color: #152237;
+  opacity: 0.7;
+  text-decoration: line-through;
+}
+
+/* Textes de la carte */
+.section-dark .card-body h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin: 0 0 0.25rem;
+}
+
+.section-dark .author {
+  font-size: 0.8rem;
+  opacity: 0.8;
+  margin: 0 0 0.4rem;
+}
+
+.section-dark .rating {
+  color: #ffc107;
+  font-size: 1rem;
+  letter-spacing: 2px;
+  margin-bottom: 0.5rem;
+}
+
+.section-dark .excerpt {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  margin: 0;
+}
+
+/* Bouton blanc centré en bas */
+.section-dark .section-footer {
+  text-align: center;
+  margin-top: 2.5rem;
+}
+
+.courses-section {
+  background-color: #ffffff;
+  color: #152237;
+  padding: 4rem 2rem;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.courses-section .container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.courses-section h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  margin: 0 0 2.25rem;
+  color: #152237;
+}
+
+/* Grille de 4 colonnes */
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+/* Visuel vert */
+.card-media {
+  position: relative;
+  height: 175px;
+  background-color: #44dd8a;
+  margin-bottom: 1.25rem;
+}
+
+.card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Badge de prix qui déborde en bas à droite */
+.price-badge {
+  position: absolute;
+  bottom: -14px;
+  right: -10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background-color: #152237;
+  color: #ffffff;
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.price-badge del {
+  font-weight: 400;
+  font-size: 0.65rem;
+  opacity: 0.85;
+  text-decoration: line-through;
+}
+
+/* Léger retrait à gauche des textes comme sur la maquette */
+.card-body {
+  padding-left: 0.5rem;
+}
+
+.card-body h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin: 0 0 0.25rem;
+  color: #152237;
+}
+
+.author {
+  font-size: 0.78rem;
+  color: #4a5568;
+  margin: 0 0 0.4rem;
+}
+
+.rating {
+  color: #ffc107;
+  font-size: 1.05rem;
+  letter-spacing: 2px;
+  margin-bottom: 0.45rem;
+}
+
+.excerpt {
+  font-size: 0.82rem;
+  line-height: 1.4;
+  color: #2d3748;
+  margin: 0;
+}
+
+/* Bouton centré */
+.section-footer {
+  text-align: center;
+  margin-top: 2.75rem;
+}
+
+.btn-more {
+  display: inline-block;
+  background-color: #152237;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 0.75rem 1.75rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+/* Variation sombre pour "Les formations récentes" */
+.courses-section.section-dark {
+  background-color: #152237;
+  color: #ffffff;
+}
+
+.section-dark h2,
+.section-dark .card-body h3 {
+  color: #ffffff;
+}
+
+.section-dark .author {
+  color: #cbd5e1;
+}
+
+.section-dark .excerpt {
+  color: #e2e8f0;
+}
+
+/* Badge de prix blanc avec texte bleu nuit */
+.section-dark .price-badge {
+  background-color: #ffffff;
+  color: #152237;
+}
+
+.section-dark .price-badge del {
+  color: #152237;
+  opacity: 0.7;
+}
+
+/* Bouton blanc centré */
+.section-dark .btn-more {
+  background-color: #ffffff;
+  color: #152237;
+}
+
+
+.section-dark .btn-more {
+  display: inline-block;
+  background-color: #ffffff;
+  color: #152237;
+  text-decoration: none;
+  padding: 0.75rem 1.75rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.navbar {
+  background-color: #152237;
+  padding: 0.9rem 2rem;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.navbar-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+/* Logo */
+.logo img {
+  height: 30px;
+  display: block;
+}
+
+/* Lien "Les formations" */
+.nav-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.nav-links a:hover {
+  opacity: 0.85;
+}
+
+/* Barre de recherche centrale */
+.search-form {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  max-width: 440px;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 6px;
+  padding: 0.45rem 0.85rem;
+}
+
+.search-form input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 0.85rem;
+}
+
+.search-form input::placeholder {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.search-form button {
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding: 0;
+  margin-left: 0.5rem;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  background-color: #132135; /* Bleu nuit de votre maquette */
+  padding: 14px 40px;
+}
+
+/* Boutons Connexion & Inscription */
+.nav-actions {
+  display: flex;
+  align-items: center;
+  padding: 15px 40px
+}
+
+/* Pousse ce bloc tout à droite */
+.auth-buttons {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 16px; /* Espace entre Connexion et Inscription */
+}
+
+.navbar {
+  display: flex;
+  align-items: center; /* Aligne verticalement le logo, les liens et les boutons */
+  padding: 15px 40px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 130px;
+  padding: 10px 24px;
+  border-radius: 6px;
+  font-family: sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #152238; /* Texte bleu très foncé */
+  text-decoration: none;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.btn-login {
+  background-color: #ffffff;
+}
+
+.btn-signup {
+  background: linear-gradient(to right, #44dd8a, #15b7e8);
+}
+
+.testimonials-section {
+  background-color: #ffffff;
+  color: #152237;
+  padding: 4.5rem 2rem;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.testimonials-section .container {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+/* Titre principal centré */
+.testimonials-section h2 {
+  text-align: center;
+  font-size: 2.1rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin: 0 0 3.5rem;
+  color: #152237;
+}
+
+/* Grille 2 colonnes */
+.testimonials-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.testimonial-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+/* Avatar circulaire */
+.testimonial-card .avatar {
+  width: 105px;
+  height: 105px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+}
+
+/* Prénom */
+.testimonial-card h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0 0 0.25rem;
+  color: #152237;
+}
+
+/* Étoiles jaunes */
+.testimonial-card .rating {
+  color: #ffc107;
+  font-size: 1.2rem;
+  letter-spacing: 3px;
+  margin-bottom: 0.75rem;
+}
+
+/* Texte de l'avis */
+.testimonial-card .review-text {
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: #2d3748;
+  margin: 0;
+}
+
+.advantages-section {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  background-color: #f7f8fa;
+  color: #152237;
+  padding: 5rem 2rem;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.advantages-section .container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Grille 2 colonnes alignées verticalement */
+.advantages-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 3rem;
+}
+
+/* Titre aligné à gauche en majuscules */
+.advantages-content h2 {
+  font-size: 2rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  margin: 0 0 2rem;
+  color: #152237;
+}
+
+/* Liste sans puces */
+.advantages-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+/* Alignement icône + texte */
+.advantages-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.25rem;
+  font-size: 0.95rem;
+  line-height: 1.45;
+  color: #152237;
+}
+
+/* Icônes vert menthe */
+.advantage-icon {
+  color: #44dd8a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.advantages-container { /* ⚠️ Remplace par le vrai nom de ta classe parente dans ton HTML */
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Image de droite */
+.advantages-media {
+  order: 1;
+}
+
+
+
+/* Responsive mobile */
+@media (max-width: 900px) {
+  .advantages-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+}
+
+
+.btn-primary {
+    display: inline-block;
+    background-color: var(--color-primary);
+    color: #ffffff;
+    padding: var(--spacing-sm) var(--spacing-md);
+    border-radius: var(--radius);
+    font-weight: 600;
+    transition: background-color 0.2 ease;
+}
+
+.btn-primary:hover {
+  background-color: var(--color-primary-hover);
+}
+
+.hero {
+     background-image:
+    linear-gradient(to right, 
+    rgba(68, 221, 138, 0.85), 
+    rgba(21, 183, 226, 0.85)),
+    url("bg-header.png");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 450px;
+  padding: 2rem;
+  color:#152237;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 0.75rem;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    margin-bottom: 1.75rem;
+}
+
+.hero .btn {
+  background-color: #ffffff;
+  color: #152237;
+  font-weight: 600;
+}
+
+.site-header {
+  width: 100%;
+  background-color: #152237;
+  padding: 0.9rem 2rem;
+  font-family: 'Montserrat';color: var(--color-text-muted);
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.testimonials-section h2 {
+  text-align: center;
+  font-size: 2.1rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 3rem;
+}
+
+.testimonials-grid {
+  display: grid;
+  gap: 3rem;
+}
+
+.testimonial-card .avatar {
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+}
+
+.testimonial-card h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+}
+
+.testimonial-card .review-text {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #2d3748;
+}
+
+.advantages-section {
+  display: flex;
+  flex-direction: column;
+  /* ... tes autres styles existants ... */
+}
+
+
+.advantages-image {
+  order: 1; /* Force l'image à passer tout en bas de la colonne */
+  width: 100%;
+  height: auto;
+}
+
+/* Le conteneur qui mettait le texte à gauche et l'image à droite */
+.advantages-container { /* Remplace par le nom de ton parent */
+  display: flex;
+  flex-direction: column; /* Passe de gauche/droite à haut/bas */
+  gap: 24px;
+}
+
+.advantages-grid {
+  display: grid;
+  align-items: center;
+  gap: 3.5rem;
+}
+
+.advantages-content h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: #152237;
+  margin-bottom: 2rem;
+}
+
+.advantages-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.advantages-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #2d3748;
+}
+
+.advantage-icon {
+  color:#44dd8a;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.advantages-media img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+/* Section : Créez vos formations avec Klivio */
+.create-courses-section {
+  background-color: #44dd8a;
+  color: #152237;
+  padding: 5rem 2rem;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.create-courses-section .container {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.create-courses-grid {
+  grid-template-columns: 1fr 1.05fr;
+  align-items: center;
+  gap: 3.5rem;
+}
+
+.create-courses-media img{
+  width: 80%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.create-courses-content h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1.25;
+  text-transform: uppercase;
+  color: #152237;
+  margin-bottom: 2rem;
+}
+
+.create-courses-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.create-courses-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: #152237;
+  font-weight: 500;
+}
+
+.create-icon {
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* Section : À propos de Klivio */
+.about-section {
+  display: grid;
+  min-height: 460px;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.about-content {
+  background-color: #f7f8fa;
+  color: #152237;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 5rem 4rem 5rem 2rem;
+}
+
+.about-inner {
+  max-width: 500px;
+  width: 100%;
+}
+
+.about-content h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: #152237;
+  margin-bottom: 1.75rem;
+}
+
+.about-content p {
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: #2d3748;
+  margin-bottom: 1.25rem;
+}
+
+.about-content p:last-child {
+  margin-bottom: 0;
+}
+
+.about-brand {
+  background-color: #152237;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 2rem;
+}
+
+.about-container {
+ display: flex;
+ flex-direction: column;
+ gap: 24px;
+} 
+
+.about-logo {
+  order: 1;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* Section : Nous contacter */
+.contact-section {
+  background-color: #ffffff;
+  color: #152237;
+  padding: 5rem 2rem;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.contact-section .container {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.contact-section h2 {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: #152237;
+  margin-bottom: 1.25rem;
+}
+
+.section-divider {
+  width: 240px;
+  height: 2px;
+  background-color: #44dd8a;
+  margin: 0 auto 3.5rem;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.form-row {
+  display: grid;
+  gap: 5rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  background-color: #152237;
+  color: #ffffff;
+  border: none;
+  padding: 0.9rem 1.1rem;
+  font-family: inherit;
+  font-size: 0.85rem;
+  outline: none;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.contact-form textarea {
+  resize: vertical;
+  min-height: 170px;
+}
+
+.form-submit {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.btn-submit {
+  min-width: 240px;
+  background-color: #44dd8a;
+  color: #152237;
+  border: none;
+  border-radius: 5px;
+  padding: 0.8rem 2rem;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.btn-submit:hover {
+  opacity: 0.9;
+}
+
+/* Pied de page */
+.site-footer {
+  background-color: #152237;
+  color: #ffffff;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.footer-top-bar {
+  height: 12px;
+  background: linear-gradient(to right, #44dd8a, #15b7e8);
+}
+
+.site-footer .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 2rem 3rem;
+}
+
+.footer-main {
+  display: grid;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.footer-brand img {
+  width: 170px;
+  height: auto;
+  display: block;
+}
+
+.footer-col h3 {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 1rem;
+}
+
+.footer-links,
+.footer-contact {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.footer-links a,
+.footer-contact li,
+.footer-contact a {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+  color: #44dd8a;
+}
+
+.footer-contact li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+}
+
+.footer-icon {
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.footer-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.footer-divider {
+  border: none;
+  height: 1.5px;
+  background-color: #44dd8a;
+  margin: 3rem 0 2rem;
+}
+
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.footer-socials {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.footer-socials a {
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  transition: color 0.15s ease;
+}
+
+.footer-socials a:hover {
+  color: #44dd8a;
+}
+
+.hero h1,
+.hero p {
+  text-transform: uppercase;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.klivio-header {
+  background-color: #132135; /* Bleu nuit de la maquette */
+  width: 100%;
+  height: 72px;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo à gauche */
+.klivio-logo {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.klivio-logo img {
+  height: 30px;
+  width: auto;
+  display: block;
+}
+
+/* Bouton burger à droite (3 barres blanches) */
+.klivio-burger {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  width: 28px;
+  height: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 2px 0;
+}
+
+.klivio-burger span {
+  display: block;
+  width: 100%;
+  height: 2.5px;
+  background-color: #ffffff;
+  border-radius: 2px;
+}
+
+/* Passage en version ordinateur (desktop) */
+@media (min-width: 768px) {
+  .klivio-header {
+    padding: 0 48px;
+  }
+
+  .klivio-burger {
+    display: none; /* Masque le burger sur grand écran */
+  }
+}
+
+.klivio-hero {
+  /* Dégradé vert vers cyan superposé sur la photo */
+  background: 
+    linear-gradient(110deg, rgba(68, 221, 138, 0.85) 0%, rgba(25, 183, 230, 0.88) 100%),
+    url("bg-header.png") center / cover no-repeat;
+  padding: 56px 24px;
+  min-height: 420px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #132135; /* Même bleu nuit que le header */
+}
+
+.klivio-hero-content {
+  max-width: 360px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.klivio-hero h1 {
+  font-size: 1.85rem; /* ~30px */
+  font-weight: 800;
+  line-height: 1.18;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  letter-spacing: -0.01em;
+}
+
+.klivio-hero p {
+  font-size: 1.05rem; /* ~17px */
+  font-weight: 500;
+  line-height: 1.4;
+  text-transform: uppercase;
+  margin-bottom: 28px;
+}
+
+.klivio-hero-btn {
+  display: inline-block;
+  background-color: #ffffff;
+  color: #132135;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 14px 32px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(19, 33, 53, 0.08);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.klivio-hero-btn:hover {
+  transform: translateY(-2px);
+  background-color: #f8fafc;
+}
+
+/* Adaptation tablette / ordinateur */
+@media (min-width: 768px) {
+  .klivio-hero {
+    min-height: 520px;
+    padding: 80px 48px;
+  }
+
+  .klivio-hero-content {
+    max-width: 680px;
+  }
+
+  .klivio-hero h1 {
+    font-size: 2.75rem;
+  }
+}
+
+.klivio-courses {
+  background-color: #ffffff;
+  padding: 40px 24px 48px;
+  color: #132135;
+}
+
+.klivio-courses h2 {
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 1.25;
+  margin-bottom: 28px;
+}
+
+/* Empilement en 1 colonne sur téléphone */
+.courses-grid {
+  display: row;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  max-width: 340px;
+  margin: 0 auto;
+}
+
+.course-card {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Bloc visuel + pastille prix */
+.course-media {
+  position: relative;
+  margin-bottom: 16px;
+}
+
+.course-cover {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  background-color: #44dd8a; /* Vert menthe de la maquette */
+  border-radius: 4px;
+}
+
+/* Pastille prix qui chevauche le bas droit */
+.course-price {
+  position: absolute;
+  right: 8px;
+  bottom: -14px;
+  background-color: #132135;
+  color: #ffffff;
+  padding: 6px 14px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  box-shadow: 0 4px 10px rgba(19, 33, 53, 0.15);
+}
+
+.price-current {
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.price-old {
+  font-size: 0.7rem;
+  text-decoration: line-through;
+  opacity: 0.75;
+}
+
+/* Textes de la carte */
+.course-body {
+  padding: 0 8px;
+}
+
+.course-body h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.course-author {
+  font-size: 0.8rem;
+  color: #4b5563;
+  margin-bottom: 6px;
+}
+
+.course-rating {
+  color: #fbbf24; /* Jaune étoile */
+  font-size: 1rem;
+  letter-spacing: 2px;
+  margin-bottom: 6px;
+}
+
+.course-rating .star-empty {
+  color: #fde68a; /* Étoile pâle pour les notes à 4/5 */
+}
+
+.course-desc {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: #374151;
+}
+
+/* Bouton du bas */
+.courses-footer {
+  text-align: center;
+  margin-top: 36px;
+}
+
+.btn-dark {
+  display: inline-block;
+  background-color: #132135;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 12px 24px;
+  border-radius: 6px;
+}
+
+/* Passage sur 2 puis 4 colonnes sur grand écran */
+@media (min-width: 768px) {
+  .courses-grid {
+    max-width: 1120px;
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .courses-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Variante fond bleu nuit */
+.klivio-courses--dark {
+  background-color: #132135;
+  color: #ffffff;
+}
+
+.klivio-courses--dark .course-price {
+  background-color: #ffffff;
+  color: #132135;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+.klivio-courses--dark .course-author,
+.klivio-courses--dark .course-desc {
+  color: #e2e8f0;
+}
+
+.klivio-courses--dark .course-rating .star-empty {
+  color: rgba(251, 191, 36, 0.35); /* Étoile atténuée sur fond sombre */
+}
+
+/* Bouton blanc du bas */
+.btn-light {
+  display: inline-block;
+  background-color: #ffffff;
+  color: #132135;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 12px 24px;
+  border-radius: 6px;
+}
+
+.klivio-reviews {
+  background-color: #ffffff;
+  padding: 44px 24px 52px;
+  color: #132135;
+}
+
+.klivio-reviews h2 {
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 32px;
+}
+
+.reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  max-width: 340px;
+  margin: 0 auto;
+}
+
+.review-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centre l'avatar, le prénom et les étoiles */
+}
+
+.review-avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 12px;
+}
+
+.review-card h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.review-rating {
+  color: #fbbf24;
+  font-size: 1.15rem;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.review-text {
+  width: 100%;
+  text-align: left; /* Le commentaire reste aligné à gauche comme sur la maquette */
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: #374151;
+}
+
+/* Passage sur 2 colonnes sur tablette / ordinateur */
+@media (min-width: 768px) {
+  .reviews-list {
+    flex-direction: row;
+    max-width: 820px;
+    gap: 48px;
+  }
+
+  .review-card {
+    flex: 1;
+  }
+}
+
+.reviews-section {
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #161d2f;
+  padding: 8px 4px;
+}
+
+.reviews-title {
+  text-align: center;
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  margin: 0 0 24px;
+  color: #161d2f;
+}
+
+.review-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.avatar {
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 12px;
+  background-color: #e5e7eb;
+}
+
+.author {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin: 0 0 4px;
+  color: #161d2f;
+}
+
+.stars {
+  color: #facc15;
+  font-size: 1.15rem;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.comment {
+  width: 100%;
+  text-align: left;
+  font-size: 0.85rem;
+  line-height: 1.55;
+  color: #4b5563;
+  margin: 0;
+}
+
+.conteneur {
+  display: flex;
+  flex-direction: column;
+  gap: 16px; /* Espace automatique entre chaque élément vertical */
+}
+
+.conteneur {
+  display: grid;
+  grid-auto-flow: row;
+  gap: 16px;
+}

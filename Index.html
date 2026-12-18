@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Klivio - Plateforme d'apprentissage en ligne et formations certifiantes</title>
+  <meta name="description"
+    content="Découvrez Klivio, la plateforme de formations en ligne conçue pour développer vos compétences professionnelles à votre rythme avec des experts du secteur.">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="navbar-container">
+      <!-- Logo Klivio -->
+      <a href="/" class="logo">
+        <img src="logo.png" alt="Logo Klivio" width="110" height="40">
+      </a>
+
+      <!-- Lien de navigation -->
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="#formations">Les formations</a>
+      </nav>
+
+      <!-- Barre de recherche -->
+      <form class="search-form" action="#" method="get">
+        <input type="search" placeholder="Rechercher" aria-label="Rechercher une formation">
+        <button type="submit" aria-label="Lancer la recherche">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+      </form>
+
+      <!-- Boutons d'action -->
+      <div class="nav-actions">
+        <a href="#" class="btn btn-login">Connexion</a>
+        <a href="#" class="btn btn-signup">Inscription</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- Bannière Hero (le dégradé s'applique sur .hero en CSS) -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <h1 id="hero-title">Klivio, l'allié de votre progression</h1>
+        <p>Les meilleures formations sur le développement personnel.</p>
+        <a href="#formations" class="btn">En savoir plus</a>
+      </div>
+    </section>
+
+    <!-- Section 1 : Formations populaires -->
+    <section id="formations" class="courses-section">
+      <div class="container">
+        <h2>Les formations populaires</h2>
+
+        <div class="courses-grid">
+          <!-- Carte 1 -->
+          <article class="course-card">
+            <div class="card-media">
+              <div class="card-placeholder"></div>
+              <span class="price-badge">15,99 € <del>60 €</del></span>
+            </div>
+            <div class="card-body">
+              <h3>Parler en public</h3>
+              <p class="author">Sonia Lefèvre | Coach prise de parole</p>
+              <div class="rating" role="img" aria-label="Note de 5 sur 5">★★★★★</div>
+              <p class="excerpt">Gagnez en aisance et captez votre auditoire</p>
+            </div>
+          </article>
+
+          <!-- Carte 2 -->
+          <article class="course-card">
+            <div class="card-media">
+              <div class="card-placeholder"></div>
+              <span class="price-badge">15,99 € <del>60 €</del></span>
+            </div>
+            <div class="card-body">
+              <h3>Gérer le stress</h3>
+              <p class="author">Lucie Garnier | Formatrice</p>
+              <div class="rating" role="img" aria-label="Note de 5 sur 5">★★★★★</div>
+              <p class="excerpt">Apprenez à rester serein face aux défis</p>
+            </div>
+          </article>
+
+          <!-- Carte 3 -->
+          <article class="course-card">
+            <div class="card-media">
+              <div class="card-placeholder"></div>
+              <span class="price-badge">15,99 € <del>60 €</del></span>
+            </div>
+            <div class="card-body">
+              <h3>Travailler en équipe</h3>
+              <p class="author">David Moreau | Expert</p>
+              <div class="rating" role="img" aria-label="Note de 5 sur 5">★★★★★</div>
+              <p class="excerpt">Collaborez efficacement, même à distance</p>
+            </div>
+          </article>
+
+          <!-- Carte 4 -->
+          <article class="course-card">
+            <div class="card-media">
+              <div class="card-placeholder"></div>
+              <span class="price-badge">15,99 € <del>60 €</del></span>
+            </div>
+            <div class="card-body">
+              <h3>Gérer son temps</h3>
+              <p class="author">Claire Dumas | Coach organisation</p>
+              <div class="rating" role="img" aria-label="Note de 5 sur 5">★★★★★</div>
+              <p class="excerpt">Optimisez vos journées et gagnez en efficacité</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-footer">
+          <a href="#" class="btn-more">Voir plus de formations</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2 : Formations récentes (Fond sombre) -->
+    <section class="courses-section section-dark">
+      <div class="container">
+        <h2>Les formations récentes</h2>
+
+        <div class="courses-grid">
+          <!-- Carte 1 -->
+          <article class="course-card">
+            <div class="card-media">
+              <div class="card-placeholder"></div>
+              <span class="price-badge">15,99 € <del>60 €</del></span>
+            </div>
+            <div class="card-body">
+              <h3>Mieux communiquer</h3>
+              <p class="author">Julien Martel | Coach en comm.</p>
+              <div class="rating" role="img" aria-label="Note de 5 sur 5">★★★★★</div>
+              <p class="excerpt">Améliorez vos échanges et votre impact relationnel</p>
+            </div>
+          </article>
+
+          <!-- Carte 2 -->
+          <article class="course-card">
+            <div class="card-media">
+              <div class="card-placeholder"></div>
+              <span class="price-badge">15,99 € <del>60 €</del></span>
+            </div>
+            <div class="card-body">
+              <h3>Maîtriser ses émotions</h3>
+              <p class="author">Amel Benali | Psy. du travail</p>
+              <div class="rating" role="img" aria-label="Note de 5 sur 5">★★★★★</div>
+              <p class="excerpt">Développez calme et intelligence émotionnelle</p>
+            </div>
+          </article>
+
+          <!-- Carte 3 -->
+          <article class="course-card">
+            <div class="card-media">
+              <div class="card-placeholder"></div>
+              <span class="price-badge">15,99 € <del>60 €</del></span>
+            </div>
+            <div class="card-body">
+              <h3>Résoudre les problèmes</h3>
+              <p class="author">Thomas Rivière | Expert</p>
+              <div class="rating" role="img" aria-label="Note de 5 sur 5">★★★★★</div>
+              <p class="excerpt">Analysez, décidez et trouvez des solutions durables</p>
+            </div>
+          </article>
+
+          <!-- Carte 4 -->
+          <article class="course-card">
+            <div class="card-media">
+              <div class="card-placeholder"></div>
+              <span class="price-badge">15,99 € <del>60 €</del></span>
+            </div>
+            <div class="card-body">
+              <h3>Leadership positif</h3>
+              <p class="author">Marc Nguyen | Consultant</p>
+              <div class="rating" role="img" aria-label="Note de 5 sur 5">★★★★★</div>
+              <p class="excerpt">Inspirez, motivez et fédérez votre équipe</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-footer">
+          <a href="#" class="btn-more">Voir plus de formations</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3 : Avis clients -->
+    <section class="testimonials-section">
+      <div class="container">
+        <h2>AVIS CLIENTS</h2>
+
+        <div class="testimonials-grid">
+          <!-- Avis 1 : Juliette -->
+          <article class="testimonial-card">
+            <img src="juliette.png" alt="Portrait de Juliette" class="avatar">
+            <h3>Juliette</h3>
+            <div class="rating" role="img" aria-label="Note de 5 sur 5">★★★★★</div>
+            <p class="review-text">
+              J’ai trouvé le parcours très bien structuré : vidéos courtes, quizzes pertinents et projets pratiques qui m’ont permis d’appliquer immédiatement les notions. L’interface est claire et la progression est motivante — parfait pour se former en autonomie.
+            </p>
+          </article>
+
+          <!-- Avis 2 : Camille -->
+          <article class="testimonial-card">
+            <img src="camille.png" alt="Portrait de Camille" class="avatar">
+            <h3>Camille</h3>
+            <div class="rating" role="img" aria-label="Note de 5 sur 5">★★★★★</div>
+            <p class="review-text">
+              Bon équilibre entre théorie et pratique. Les chapitres sont détaillés, et le support et les corrections automatiques ont vraiment aidé. Idéal pour démarrer et progresser rapidement.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+<!-- Section 4 : Les avantages Klivio -->
+<section class="advantages-section">
+  <div class="container advantages-grid">
+    
+    <!-- Colonne gauche : Titre et liste -->
+    <div class="advantages-content">
+      <h2>LES AVANTAGES KLIVIO</h2>
+
+      <ul class="advantages-list">
+        <li>
+          <span class="advantage-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+              <line x1="9" y1="15" x2="15" y2="9"></line>
+              <polyline points="10 9 15 9 15 14"></polyline>
+            </svg>
+          </span>
+          <span>Suivi de sa progression</span>
+        </li>
+
+        <li>
+          <span class="advantage-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 20h9"></path>
+              <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+            </svg>
+          </span>
+          <span>Exercices et QCM pour la mise en pratique</span>
+        </li>
+
+        <li>
+          <span class="advantage-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+          </span>
+          <span>Possibilité de télécharger/imprimer les formations</span>
+        </li>
+
+        <li>
+          <span class="advantage-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+            </svg>
+          </span>
+          <span>Contenu qualitatif et vérifié</span>
+        </li>
+
+        <li>
+          <span class="advantage-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+          </span>
+          <span>Suivi en autonomie, 24h/24, 7j/7</span>
+        </li>
+
+        <li>
+          <span class="advantage-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+          </span>
+          <span>Espaces d'échanges dédiés pour poser ses questions sur les formations</span>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Colonne droite : Image -->
+    <div class="advantages-media">
+      <img src="avantages.png" alt="Apprenante souriante travaillant sur son ordinateur portable">
+    </div>
+
+  </div>
+</section>
+
+<!-- Section 5 : Créez vos formations avec Klivio -->
+<section class="create-courses-section">
+  <div class="container create-courses-grid">
+
+    <!-- Colonne gauche : Image -->
+    <div class="create-courses-media">
+      <img src="become-author.png" alt="Formateur préparant un cours en ligne à son bureau">
+    </div>
+
+    <!-- Colonne droite : Titre et liste -->
+    <div class="create-courses-content">
+      <h2>CRÉEZ VOS FORMATIONS<br>AVEC KLIVIO</h2>
+
+      <ul class="create-courses-list">
+        <li>
+          <span class="create-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="8" r="5"></circle>
+              <path d="M3 18h11a3 3 0 0 1 3 3H3v-3z"></path>
+            </svg>
+          </span>
+          <span>Commission unique, au pourcentage sur les ventes</span>
+        </li>
+
+        <li>
+          <span class="create-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+            </svg>
+          </span>
+          <span>Mise en avant sur la plateforme</span>
+        </li>
+
+        <li>
+          <span class="create-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 3a2.828 2.828 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"></path>
+            </svg>
+          </span>
+          <span>Contrôle total sur le cours : contenu, prix</span>
+        </li>
+
+        <li>
+          <span class="create-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="3"></circle>
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+            </svg>
+          </span>
+          <span>Fonctionnalités avancées : espace commentaires, possibilité de créer des QCM, exercices, vidéos, téléchargement en PDF, suivi des statistiques des ventes, gestion de codes promos, gestion de la facturation, etc</span>
+        </li>
+
+        <li>
+          <span class="create-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+              <circle cx="12" cy="10" r="3"></circle>
+              <path d="M7 21v-2a4 4 0 0 1 4-4h2a4 4 0 0 1 4 4v2"></path>
+            </svg>
+          </span>
+          <span>Le professeur reste 100% propriétaire de sa formation et conserve tous ses droits d'auteur</span>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- Section 6 : À propos de Klivio -->
+<section class="about-section">
+  <!-- Moitié gauche : Texte sur fond clair -->
+  <div class="about-content">
+    <div class="about-inner">
+      <h2>À PROPOS DE KLIVIO</h2>
+      <p>
+        Chez Klivio, nous défendons des valeurs fondamentales qui définissent notre approche éducative. Nous nous engageons à assurer une rémunération équitable pour les créateurs de contenu, reconnaissant la qualité de leur travail.
+      </p>
+      <p>
+        Favorisant l'autonomie d'apprentissage, notre plateforme offre la flexibilité nécessaire pour explorer divers sujets. La transparence est au cœur de notre démarche, garantissant une clarté totale sur les formations que les instructeurs proposent. Ensemble, ces valeurs forment le socle d'une éducation enrichissante et équitable, guidant notre mission d'offrir des opportunités d'apprentissage de qualité.
+      </p>
+    </div>
+  </div>
+
+  <!-- Moitié droite : Logo sur fond bleu nuit -->
+  <div class="about-brand">
+    <img src="logo.png" alt="Logo Klivio" class="about-logo">
+  </div>
+</section>
+
+<!-- Section 7 : Nous contacter -->
+<section id="contact" class="contact-section">
+  <div class="container">
+    <h2>NOUS CONTACTER</h2>
+    <div class="section-divider" aria-hidden="true"></div>
+
+    <form class="contact-form" action="#" method="post">
+      <div class="form-row">
+        <input type="text" name="name" placeholder="Nom" aria-label="Nom" required>
+        <input type="email" name="email" placeholder="Email" aria-label="Email" required>
+      </div>
+
+      <textarea name="message" rows="7" placeholder="Votre message" aria-label="Votre message" required></textarea>
+
+      <div class="form-submit">
+        <button type="submit" class="btn-submit">Envoyer</button>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+
+<!-- Pied de page -->
+<footer class="site-footer">
+  <!-- Barre supérieure en dégradé -->
+  <div class="footer-top-bar" aria-hidden="true"></div>
+
+  <div class="container">
+    <!-- Partie supérieure du footer -->
+    <div class="footer-main">
+      <!-- Logo -->
+      <div class="footer-brand">
+        <a href="/">
+          <img src="logo.png" alt="Logo Klivio" width="160" height="58">
+        </a>
+      </div>
+
+      <!-- Colonne 1 : Mentions légales -->
+      <div class="footer-col">
+        <h3>Mentions légales</h3>
+        <ul class="footer-links">
+          <li><a href="#">CGU</a></li>
+          <li><a href="#">CGV</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Colonne 2 : Coordonnées -->
+      <div class="footer-col">
+        <h3>Coordonnées</h3>
+        <ul class="footer-contact">
+          <li>
+            <span class="footer-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </span>
+            <span>1 place république,<br>75003 Paris</span>
+          </li>
+          <li>
+            <span class="footer-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+            </span>
+            <a href="tel:0102030405">01.02.03.04.05</a>
+          </li>
+          <li>
+            <span class="footer-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </span>
+            <a href="mailto:contact@klivio.fr">contact@klivio.fr</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Boutons d'action -->
+      <div class="footer-actions">
+        <a href="#" class="btn btn-login">Connexion</a>
+        <a href="#" class="btn btn-signup">Inscription</a>
+      </div>
+    </div>
+
+    <!-- Trait séparateur vert -->
+    <hr class="footer-divider">
+
+    <!-- Barre inférieure -->
+    <div class="footer-bottom">
+      <p class="copyright">© Klivio - 2025</p>
+
+      <div class="footer-socials">
+        <span>Suivez - nous</span>
+        <a href="#" aria-label="Facebook">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2C6.477 2 2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12c0-5.523-4.477-10-10-10z"></path>
+          </svg>
+        </a>
+        <a href="#" aria-label="X (Twitter)">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path>
+          </svg>
+        </a>
+        <a href="#" aria-label="Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+        <a href="#" aria-label="LinkedIn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
